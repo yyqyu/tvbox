@@ -1331,29 +1331,7 @@
             "type": 0,
             "url": "./spider/json/music.json"
         },
-        {
-            "name": "国内",
-            "type": 0,
-            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/ediart/tvbox/refs/heads/main/TVBoxOSC/tvbox/黄色仓库_国产系列.m3u"
-        },
-        {
-            "name": "国外",
-            "type": 0,
-            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/ediart/tvbox/refs/heads/main/TVBoxOSC/tvbox/黄色仓库_日韩系列.m3u"
-        },
-		{
-            "name": "剧场",
-            "type": 0,
-            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/午夜剧场.txt"
-        },
-        {
-            "name": "Gather.韩国女团",
-            "type": 0,
-            "url": "./spider/m3u/韩国女团.txt",
-            "ua": "okhttp/3.15",
-            "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-            "logo": "https://epg.112114.xyz/logo/{name}.png"
-        },
+
         {
             "name": "香蕉视频",
             "type": 0,
