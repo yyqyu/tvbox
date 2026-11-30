@@ -1329,7 +1329,7 @@
         {
             "name": "music",
             "type": 0,
-            "url": "./spider/music.json"
+            "url": "./spider/json/music.json"
         },
         {
             "name": "姐姐库",
