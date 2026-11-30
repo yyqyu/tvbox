@@ -1324,7 +1324,12 @@
         {
             "name": "默认直播",
             "type": 0,
-            "url": "./playlist"
+            "url": "./spider/m3u/playlist"
+        },
+        {
+            "name": "music",
+            "type": 0,
+            "url": "./spider/music.json"
         },
         {
             "name": "姐姐库",
