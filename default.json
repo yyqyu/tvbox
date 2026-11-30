@@ -1332,11 +1332,6 @@
             "url": "./spider/json/music.json"
         },
         {
-            "name": "姐姐库",
-            "type": 0,
-            "url": "./spider/m3u/actress/女优库全集.m3u"
-        },
-        {
             "name": "国内",
             "type": 0,
             "url": "https://gh-proxy.org/https://raw.githubusercontent.com/ediart/tvbox/refs/heads/main/TVBoxOSC/tvbox/黄色仓库_国产系列.m3u"
