@@ -1,15 +1,19 @@
 
 #EXTINF:-1 tvg-name="惊艳" tvg-logo="https://live.fanmingming.cn/tv/惊艳.png" group-title="其他",惊艳
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/85.ts&line=1
+#EXTINF:-1 tvg-name="惊艳" tvg-logo="https://live.fanmingming.cn/tv/惊艳.png" group-title="其他",惊艳
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/87.ts&line=2
+#EXTINF:-1 tvg-name="惊艳" tvg-logo="https://live.fanmingming.cn/tv/惊艳.png" group-title="其他",惊艳
 http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/sajdxxzc/index.m3u8&line=3
 
 #EXTINF:-1 tvg-name="多拉" tvg-logo="https://live.fanmingming.cn/tv/多拉.png" group-title="其他",潘多拉粉
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/86.ts&line=1
+#EXTINF:-1 tvg-name="多拉" tvg-logo="https://live.fanmingming.cn/tv/多拉.png" group-title="其他",潘多拉粉
 http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/8c855d75/index.m3u8&line=2
 
 #EXTINF:-1 tvg-name="松1" tvg-logo="https://live.fanmingming.cn/tv/松1.png" group-title="其他",松1
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/88.ts&line=1
+#EXTINF:-1 tvg-name="松1" tvg-logo="https://live.fanmingming.cn/tv/松1.png" group-title="其他",松1
 http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/8c85giea/index.m3u8&line=2
 
 #EXTINF:-1 tvg-name="松3" tvg-logo="https://live.fanmingming.cn/tv/松3.png" group-title="其他",松3
